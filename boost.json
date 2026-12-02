@@ -15,7 +15,6 @@
         "octane-development",
         "fluxui-development",
         "livewire-development",
-        "echo-development",
         "tailwindcss-development"
     ]
 }

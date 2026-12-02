@@ -321,6 +321,9 @@ php artisan device:user query --serial=SN001
 php artisan device:attlog query --serial=SN001 --start="2026-09-01 00:00:00" --end="2026-09-11 23:59:59"
 php artisan device:attlog upload --serial=SN001
 php artisan device:attlog clear --serial=SN001 --force
+
+
+php artisan device:attlog query  --start="2026-11-01 00:00:00" --end="2026-12-31 23:59:59" --force
 ```
 
 | Action | Meaning |

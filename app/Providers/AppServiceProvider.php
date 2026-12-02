@@ -37,8 +37,8 @@ class AppServiceProvider extends ServiceProvider
             Event::listen(TickTerminated::class, DisconnectRabbitMq::class);
         }
 
-//        DevCommands::artisan('serve --host=localhost --port=9000', 'server');
-        DevCommands::artisan('octane:start --server=frankenphp --host=0.0.0.0 --port=6060', 'server')->green();
+       DevCommands::artisan('serve --host=0.0.0.0 --port=6060', 'server');
+        // DevCommands::artisan('octane:start --server=frankenphp --host=0.0.0.0 --port=6060', 'server')->green();
         DevCommands::artisan('pail --timeout=0 -v', 'logs')->blue();
 
         DevCommands::artisan('device:heartbeat --watch', 'device-heartbeat')->blue();
